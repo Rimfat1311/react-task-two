@@ -1,27 +1,30 @@
-import React from "react";
-import { Route, Router, Routes } from "react-router-dom";
-import Home from "./pages/Home";
-import Gallery from "./pages/Gallery";
-import Projects from "./pages/Projects";
-import Certifications from "./pages/Certifications";
-import Contact from "./pages/Contact";
+// import React from 'react'
+// import Navbar from './components/ProfileCard'
+// import ProfileCard from './components/ProfileCard'
+
+import { RiFacebookFill } from "react-icons/ri";
 import Navbar from "./components/Navbar";
-import Footer from "./components/Footer";
+import Hero from "./components/home/Hero";
+// const App = () => {
+//   return (
+//     <div>
+//       <ProfileCard />
+
+//     </div>
+//   )
+// }
+
+// export default App
+
 
 const App = () => {
   return (
     <div>
       <Navbar />
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/gallery" element={<Gallery />} />
-        <Route path="/projects" element={<Projects />} />
-        <Route path="/certifications" element={<Certifications />} />
-        <Route path="/contact" element={<Contact />} />
-      </Routes>
-      <Footer />
-    </div>
-  );
-};
+      <Hero />
 
-export default App;
+    </div>
+  )
+}
+
+export default App

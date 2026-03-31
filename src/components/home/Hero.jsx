@@ -1,60 +1,3 @@
-
-
-
-
-// import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
-
-// export default function HeroSection() {
-//   return (
-//     <section className="bg-white  py-3 md:py-">
-//       <div className=" ml-24 px-6 md:px-9 flex flex-col md:flex-row items-center justify-between gap-12">
-//         {/* Left Content */}
-//         <div className="md:w-1/2 w-full space-y-20">
-//           {/* Title */}
-//           <div>
-//             <p className="text-gray-400 text-xl md:text-5xl tracking-wide mb-2">PROJECT</p>
-//             <h1 className="text-4xl md:text-6xl font-bold text-gray-800 leading-tight">Lorum</h1>
-//           </div>
-
-//           {/* Arrows + Counter */}
-//           <div className="flex items-start gap-6 space-y-24 flex-col">
-//             {/* Arrows */}
-//             <div className="flex items-center gap-2">
-//               <button className="w-10 h-10 border border-gray-300 rounded flex items-center justify-center hover:bg-gray-100 transition">
-//                 <FaArrowLeft size={16} />
-//               </button>
-//               <button className="w-10 h-10 border border-gray-300 rounded flex items-center justify-center hover:bg-gray-100 transition">
-//                 <FaArrowRight size={16} />
-//               </button>
-//             </div>
-//             {/* Counter */}
-//             <div className="text-base text-gray-400 tracking-widest">
-//               <span className="text-black font-semibold">01</span> / 02
-//             </div>
-//           </div>
-//         </div>
-
-//         {/* Right Content: Image */}
-//         <div className="md:w-1/2 w-full flex justify-center relative">
-//           <img
-//             src="/assets/images/hero-image.jpg"
-//             alt="Project"
-//             width={200}
-//             className="w-full max-w-md object-cover  shadow-lg"
-//           />
-//           {/* <div className="absolute -bottom-10 left-0 text-sm uppercase text-gray-700 tracking-widest">
-//             View Project &rarr;
-//           </div> */}
-//         </div>
-//       </div>
-//     </section>
-//   );
-// }
-
-
-
-
-// Landing Page Component
 import { ChevronLeft, ChevronRight, MapPin } from 'lucide-react';
 
 const LandingPage = () => {
@@ -87,12 +30,12 @@ const LandingPage = () => {
   ];
 
   return (
-    <div className="pt-20">
+    <>
       {/* Hero Section */}
-      <section className="min-h-screen flex items-center bg-gradient-to-br from-gray-50 to-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div>
+      <section className="min-h-screen  items-center bg-gradient-to-br from-gray-50 to-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-24 ">
+          <div className="grid grid-cols-1 lg:grid-cols-2  ">
+            <div className='max-w-4xl' >
               <h1 className="text-5xl lg:text-7xl font-light text-gray-400 mb-4">
                 PROJECT
               </h1>
@@ -116,11 +59,11 @@ const LandingPage = () => {
                 VIEW PROJECT →
               </button>
             </div>
-            <div className="relative">
+            <div className="bg-gray-200" >
               <img
                 src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&h=800&fit=crop"
                 alt="Modern Architecture"
-                className="w-full h-96 lg:h-[600px] object-cover rounded-lg shadow-2xl"
+                className="w-full h-96 lg:h-[500px] object-cover rounded-lg shadow-2xl"
               />
             </div>
           </div>
@@ -146,10 +89,10 @@ const LandingPage = () => {
             <div>
               <h2 className="text-4xl font-light text-gray-400 mb-2">About</h2>
               <p className="text-gray-600 mb-8 leading-relaxed">
-                Lorem ipsum is simply dummy text of the printing and typesetting industry. 
-                Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, 
-                when an unknown printer took a galley of type and scrambled it to make a type specimen book. 
-                It has survived not only five centuries, but also the leap into electronic typesetting, 
+                Lorem ipsum is simply dummy text of the printing and typesetting industry.
+                Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,
+                when an unknown printer took a galley of type and scrambled it to make a type specimen book.
+                It has survived not only five centuries, but also the leap into electronic typesetting,
                 remaining essentially unchanged.
               </p>
               <button className="text-gray-900 font-medium hover:underline">
@@ -170,16 +113,16 @@ const LandingPage = () => {
             <div>
               <div className="text-6xl font-light text-gray-300 mb-4">1</div>
               <p className="text-gray-600 leading-relaxed">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
-                Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
                 Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.
               </p>
             </div>
             <div>
               <div className="text-6xl font-light text-gray-300 mb-4">2</div>
               <p className="text-gray-600 leading-relaxed">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
-                Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
                 Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.
               </p>
             </div>
@@ -270,7 +213,7 @@ const LandingPage = () => {
           </div>
         </div>
       </section>
-    </div>
+    </>
   );
 };
 

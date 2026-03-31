@@ -1,6 +1,6 @@
 import React from 'react';
 
-const Button = ({ children, onClick, className = '', type = 'button', disabled = false, ...props }) => {
+const Button = ({ children, content, onClick, className='', type = 'button',  disabled = false, ...props }) => {
   return (
     <button
       type={type}
@@ -8,8 +8,9 @@ const Button = ({ children, onClick, className = '', type = 'button', disabled =
       disabled={disabled}
       className={`px-4 py-2 bg-blue-500 text-white font-semibold rounded-lg shadow-md hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-400 focus:ring-opacity-75 transition duration-200 ${disabled ? 'opacity-50 cursor-not-allowed' : ''} ${className}`}
       {...props}
+      
     >
-      {children}
+      {content}
     </button>
   );
 };
